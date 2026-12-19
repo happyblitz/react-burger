@@ -11,8 +11,8 @@
 - Добавить исправленные файлы в индекс: `git add .`
 - Повторить коммит
 
-**Рекомендация:**  
-Для предотвращения ошибок на этапе коммита предварительно выполните:  
+**Рекомендация:**
+Для предотвращения ошибок на этапе коммита предварительно выполните:
 `npm run lint`. Это позволит выявить и исправить проблемы до создания коммита.
 
 Есть также команды для запуска проверок по отдельности:
@@ -28,11 +28,11 @@
 В проекте настроены алиасы, которые можно использовать при импорте модулей:
 
 ```
-	alias: {
-		'@': path.resolve(__dirname, './src'),
-		'@components': path.resolve(__dirname, './src/components'),
-		'@services': path.resolve(__dirname, './src/utils'),
-		'@pages': path.resolve(__dirname, './src/pages'),
-		'@utils': path.resolve(__dirname, './src/utils'),
-	},
+  alias: {
+    '@': path.resolve(__dirname, './src'),
+    '@components': path.resolve(__dirname, './src/components'),
+    '@services': path.resolve(__dirname, './src/utils'),
+    '@pages': path.resolve(__dirname, './src/pages'),
+    '@utils': path.resolve(__dirname, './src/utils'),
+  },
 ```
